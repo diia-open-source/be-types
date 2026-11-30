@@ -9,6 +9,7 @@ message DiiaTemplateButton {
   string name = 1;
   string action = 2;
   optional string resource = 3;
+  optional string subresource = 4;
 }
 
 message DiiaTemplateData {
