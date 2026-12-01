@@ -1,5 +1,6 @@
 import { ActHeaders, GenericObject } from '../common.js'
 import { PlatformType } from '../generated/platformType.js'
+import { Language } from '../language.js'
 import {
     AcquirerSession,
     BaseSession,
@@ -26,6 +27,7 @@ export interface AppUserActionHeaders extends ActHeaders {
     platformVersion: string
     appVersion: string
     platformType: PlatformType
+    diiaLanguage?: Language
 }
 
 export declare type DiiaOfficeUserActionArguments = UserActionArguments<UserActionHeaders, DiiaOfficeUserSession>
